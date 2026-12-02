@@ -1,4 +1,15 @@
-# 🏀 Real-time-Basketball-Violation-Detection
+# Basketball Video Analytics | YOLO & Pose Estimation
+
+A computer vision research prototype exploring travel and double-dribble detection using basketball detection and player pose estimation.
+
+## Project scope
+
+This is experimental decision support, not a validated officiating system. Accuracy across different camera positions, lighting and gameplay conditions requires evaluation.
+
+The implementation notes below describe the original project. Setup and live performance have not been independently retested during this documentation update.
+
+---
+
 
 ## 🎯 Purpose
 Basketball is one of the most dynamic sports, but also one of the most criticized for referee decisions that can change the outcome of championships.  
@@ -41,8 +52,8 @@ The system combines **YOLO object detection** and **pose estimation** to track b
 
 1. **Clone the repository**  
    ```bash
-   git clone <your-repo-url>
-   cd AI-Basketball-Referee
+   git clone https://github.com/Kavintha-Wijesinghe/Real-time-Basketball-Violation-Detection.git
+   cd Real-time-Basketball-Violation-Detection
    ```
 
 2. **Create a conda environment**  
