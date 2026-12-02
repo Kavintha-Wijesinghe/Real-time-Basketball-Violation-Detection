@@ -1,5 +1,22 @@
 # Basketball Video Analytics | YOLO & Pose Estimation
 
+**Engineering portfolio | Video analytics, pose estimation and custom detection workflows.**
+
+## Project at a glance
+
+```mermaid
+flowchart LR
+    A["Video frames"] --> B["Ball detection and pose estimation"] --> C["Temporal rules and review overlay"]
+```
+
+*High-level workflow derived from the project documentation, not a runtime trace.*
+
+## Scope and validation
+
+Experimental rule detection; not certified officiating. Validate against labeled video before relying on alerts. Existing implementation and setup notes are retained below. No new performance measurements are claimed.
+
+---
+
 A computer vision research prototype exploring travel and double-dribble detection using basketball detection and player pose estimation.
 
 ## Project scope
